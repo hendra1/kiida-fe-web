@@ -5,13 +5,16 @@
       "firebase.json",
       ".firebaserc",
       "**/.*",
+      "**/.*/**",
+      ".git/**",
       "**/node_modules/**",
       "src/**",
       "scripts/**",
-      "*.pdf",
+      "**/*.pdf",
       "assets/*.ai",
       "assets/*.eps",
-      "assets/JPG/**"
+      "assets/JPG/**",
+      "assets/PDF/**"
     ],
     "rewrites": [
       {
