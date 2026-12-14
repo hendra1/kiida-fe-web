@@ -7,7 +7,7 @@ export const site = {
   brand: "KIIDA",
   legalName: "PT Kiida Tumbuh Bersama",
   founded: "2025",
-  url: "https://kiida.app",
+  url: "https://kiida.id",
   address: {
     line1: "District 8, Prosperity Tower Lt. 18",
     line2: "Jl. Jend. Sudirman Kav. 52-53, SCBD Lot 28",
@@ -24,10 +24,10 @@ export const site = {
   whatsappDisplay: "+62 811 9900 8822",
   whatsappHref: "https://wa.me/6281199008822",
   email: {
-    hello: "hello@kiida.app",
-    support: "support@kiida.app",
-    partners: "partners@kiida.app",
-    privacy: "privacy@kiida.app"
+    hello: "hello@kiida.id",
+    support: "support@kiida.id",
+    partners: "partners@kiida.id",
+    privacy: "privacy@kiida.id"
   },
   hours: {
     en: "Monday – Friday, 09:00 – 18:00 WIB (GMT+7)",

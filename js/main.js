@@ -456,7 +456,7 @@ export function initForms() {
 
       const submitBtn = form.querySelector('button[type="submit"]');
       const statusBox = form.querySelector(".form-status");
-      const recipientEmail = form.dataset.recipient || document.body.dataset.defaultEmail || "hello@kiida.app";
+      const recipientEmail = form.dataset.recipient || document.body.dataset.defaultEmail || "hello@kiida.id";
       const subjectPrefix = form.dataset.subject || "KIIDA Inquiry";
 
       const data = new FormData(form);
